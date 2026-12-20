@@ -1,4 +1,4 @@
 {
   "chessComLive": true,
-  "minimumBuild": 24
+  "minimumVersion": "0.10.0"
 }
